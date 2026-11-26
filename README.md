@@ -31,7 +31,7 @@ The data is KwikDrop's order log, exported as a CSV file. It covers 1 January to
 ![Dashboard](dashboard.png)
 
 ## link to Power BI Report
-click the link to access the full Power BI Report: [Click here](https://app.powerbi.com/view?r=eyJrIjoiM2UzYjM3ZTAtN2RiMC00M2YyLThiZWItMDE3MWU0MTIzMmNmIiwidCI6ImJjN2Y1MzUzLTgxZTYtNDk5My1hZjI4LTBhZGUzNWI4NzU4ZCJ9)
+click the link to access the full Power BI Report: [Click here](https://app.powerbi.com/view?r=eyJrIjoiMGI5Zjk1ODgtMWQxZC00ZWRjLTkzMGEtMTRjNWJiZTZjN2IwIiwidCI6ImJjN2Y1MzUzLTgxZTYtNDk5My1hZjI4LTBhZGUzNWI4NzU4ZCJ9)
 
 ## Data Cleaning and Transformation
 All steps were done in Power Query.
